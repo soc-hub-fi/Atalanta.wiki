@@ -1,0 +1,23 @@
+As defined in [src/ip/rt_pkg.sv](https://github.com/soc-hub-fi/Atalanta/blob/main/src/ip/rt_pkg.sv).
+
+Top-level maps:
+
+| Base        | Top         | Name   | Description |
+| :-:         | :-:         | :-:    | :-    |
+| 0x0000_0000 | 0x0000_1000 | `Dbg`  | Debug module |
+| 0x0000_1000 | 0x0000_5000 | `Imem` | Instruction memory |
+| 0x0000_5000 | 0x0000_9000 | `Dmem` | Data memory |
+| 0x0000_9000 | 0x0000_9300 | `Rom`  | ROM memory |
+| 0x0002_0000 | 0x0003_0000 | `Sram` | SRAM memory |
+| 0x0003_0000 | 0x0006_0000 | `Apb`  | ? APB bus |
+| 0xFFFF_0000 | 0xFFFF_FFFF | `Axi`  | ? AXI bus |
+
+APB maps:
+
+| Base        | Top         | Name     | Description |
+| :-:         | :-:         | :-:      | :-    |
+| 0x0003_0000 | 0x0003_00FF | `Gpio`   | GPIO  |
+| 0x0003_0100 | 0x0003_01FF | `Uart`   | UART  |
+| 0x0003_0200 | 0x0003_0210 | `MTimer` | Timer |
+| 0x0005_0000 | 0x0005_FFFF | `Clic`   | CLIC  |
+| 0x0006_0000 | 0x0006_FFFF | `Spi`    | SPI   |
