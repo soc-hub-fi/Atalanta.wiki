@@ -16,7 +16,7 @@ APB maps:
 
 | Base        | Top         | Name     | Description |
 | :-:         | :-:         | :-:      | :-    |
-| 0x0003_0000 | 0x0003_00FF | `Gpio`   | [GPIO](https://github.com/pulp-platform/apb_gpio/), [memory map](https://github.com/pulp-platform/apb_gpio/blob/master/docs/APB_GPIO_reference.xlsx) |
+| 0x0003_0000 | 0x0003_006F | `Gpio`   | [GPIO](https://github.com/pulp-platform/apb_gpio/), [memory map](https://github.com/pulp-platform/apb_gpio/blob/master/docs/APB_GPIO_reference.xlsx) |
 | 0x0003_0100 | 0x0003_01FF | `Uart`   | UART  |
 | 0x0003_0200 | 0x0003_0210 | `MTimer` | Timer |
 | 0x0005_0000 | 0x0005_FFFF | `Clic`   | CLIC  |
