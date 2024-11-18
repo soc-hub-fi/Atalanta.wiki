@@ -4,13 +4,13 @@ Top-level maps:
 
 | Base        | Top         | Name   | Description |
 | :-:         | :-:         | :-:    | :-    |
-| 0x0000_0000 | 0x0000_1000 | `Dbg`  | Debug module |
-| 0x0000_1000 | 0x0000_5000 | `Imem` | Instruction memory |
-| 0x0000_5000 | 0x0000_9000 | `Dmem` | Data memory |
-| 0x0000_9000 | 0x0000_9300 | `Rom`  | ROM memory |
-| 0x0002_0000 | 0x0003_0000 | `Sram` | SRAM memory |
-| 0x0003_0000 | 0x0006_0000 | `Apb`  | ? APB bus |
-| 0xFFFF_0000 | 0xFFFF_FFFF | `Axi`  | ? AXI bus |
+| 0x0000_0000 | 0x0000_1000 | `Dbg`  | Debug module memory |
+| 0x0000_1000 | 0x0000_5000 | `Imem` | Instruction memory (scratchpad) |
+| 0x0000_5000 | 0x0000_9000 | `Dmem` | Data memory (scratchpad) |
+| 0x0000_9000 | 0x0000_9300 | `Rom`  | BootROM |
+| 0x0002_0000 | 0x0003_0000 | `Sram` | SRAM memory bank(s) |
+| 0x0003_0000 | 0x0006_0000 | `Apb`  | Peripheral bus |
+| 0xFFFF_0000 | 0xFFFF_FFFF | `Axi`  | SoC-facing memory interface |
 
 APB maps:
 
