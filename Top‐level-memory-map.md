@@ -1,4 +1,4 @@
-As defined in [src/ip/rt_pkg.sv](https://github.com/soc-hub-fi/Atalanta/blob/main/src/ip/rt_pkg.sv).
+As defined in [src/ip/rt_pkg.sv](https://github.com/soc-hub-fi/Atalanta/blob/main/src/ip/rt_pkg.sv). Range is base-inclusive & top-exclusive.
 
 Top-level maps:
 
@@ -16,8 +16,8 @@ APB maps:
 
 | Base        | Top         | Name     | Description |
 | :-:         | :-:         | :-:      | :-    |
-| 0x0003_0000 | 0x0003_006F | `Gpio`   | [GPIO](https://github.com/pulp-platform/apb_gpio/), [memory map](https://github.com/pulp-platform/apb_gpio/blob/master/docs/APB_GPIO_reference.xlsx) |
-| 0x0003_0100 | 0x0003_01FF | `Uart`   | UART  |
+| 0x0003_0000 | 0x0003_0070 | `Gpio`   | [GPIO](https://github.com/pulp-platform/apb_gpio/), [memory map](https://github.com/pulp-platform/apb_gpio/blob/master/docs/APB_GPIO_reference.xlsx) |
+| 0x0003_0100 | 0x0003_0200 | `Uart`   | UART  |
 | 0x0003_0200 | 0x0003_0210 | `MTimer` | Timer |
-| 0x0005_0000 | 0x0005_FFFF | `Clic`   | CLIC  |
-| 0x0006_0000 | 0x0006_FFFF | `Spi`    | SPI   |
+| 0x0005_0000 | 0x0006_0000 | `Clic`   | CLIC  |
+| 0x0006_0000 | 0x0007_0000 | `Spi`    | SPI   |
