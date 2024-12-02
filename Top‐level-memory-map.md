@@ -8,6 +8,7 @@ Top-level maps:
 | 0x0000_1000 | 0x0000_5000 | `Imem` | Instruction memory (scratchpad) |
 | 0x0000_5000 | 0x0000_9000 | `Dmem` | Data memory (scratchpad) |
 | 0x0000_9000 | 0x0000_9300 | `Rom`  | BootROM |
+| 0x0001_0000 | 0x0001_0080 | `DMA`  | DMA configuration base address |
 | 0x0002_0000 | 0x0003_0000 | `Sram` | SRAM memory bank(s) |
 | 0x0003_0000 | 0x0007_0000 | `Apb`  | Peripheral bus |
 | 0xFFFF_0000 | 0x1_0000_0000 | `Axi`  | SoC-facing memory interface |
