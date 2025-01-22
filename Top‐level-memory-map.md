@@ -21,4 +21,4 @@ APB maps:
 | 0x0003_0100 | 0x0003_0200 | `Uart`   | [UART](https://github.com/pulp-platform/apb_uart/)  |
 | 0x0003_0200 | 0x0003_0210 | `MTimer` | [Timer](https://github.com/pulp-platform/apb_timer/) |
 | 0x0005_0000 | 0x0006_0000 | `Clic`   | [CLIC](https://github.com/pulp-platform/clic/)  |
-| 0x0006_0000 | 0x0007_0000 | `Spi`    | SPI, [RTL source](./src/ip/apb_spi_master/spi_master_apb_if.sv) |
+| 0x0006_0000 | 0x0007_0000 | `Spi`    | SPI, [RTL source](https://github.com/soc-hub-fi/Atalanta/blob/main/src/ip/apb_spi_master/spi_master_apb_if.sv) |
